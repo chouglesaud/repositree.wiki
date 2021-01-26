@@ -1,1 +1,2 @@
-Welcome to the repositree wiki!
+- [Changelog](https://github.com/chouglesaud/repositree/wiki/CHANGELOG)
+- [Privacy Policy](https://github.com/chouglesaud/repositree/wiki/Privacy-Policy)
