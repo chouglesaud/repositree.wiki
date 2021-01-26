@@ -1,0 +1,10 @@
+# Changelog
+**1.1.8**
+- `Improvements` Full filename on hovering file.
+- `Improvements` Scrollbar only visible when the mouse is on Repositree.
+- `Improvements` Settings font size is now smaller.
+- `Improvements` Auto-scroll to the top when the file opens.
+- `New` Highlight active file and folder
+
+**1.1.7**
+- `New` GitHub Auth [#2](https://github.com/chouglesaud/repositree/issues/2)
