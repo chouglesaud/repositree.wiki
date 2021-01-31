@@ -1,4 +1,9 @@
 # Changelog
+
+**1.1.9**
+- `Fix` GitHub API Calls
+- `Improvements` Support Commit Tree
+
 **1.1.8**
 - `Improvements` Full filename on hovering file.
 - `Improvements` Scrollbar only visible when the mouse is on Repositree.
