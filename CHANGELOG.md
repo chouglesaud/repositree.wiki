@@ -1,5 +1,8 @@
 # Changelog
 
+**1.2.0**
+- `fix` Tree Algorithm Changed (Repositree can load the huge repository)
+
 **1.1.9**
 - `Fix` GitHub API Calls
 - `Improvements` Support Commit Tree
