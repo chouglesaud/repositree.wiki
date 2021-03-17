@@ -1,5 +1,11 @@
 # Changelog
 
+**1.4.0**
+- `New` [github1s](https://github.com/conwnet/github1s)(VSCode) mode.
+
+**1.3.0**
+- `New` Bookmark
+
 **1.2.0**
 - `fix` Tree Algorithm Changed (Repositree can load the huge repository)
 
