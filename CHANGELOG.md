@@ -1,5 +1,8 @@
 # Changelog
 
+**1.5.0**
+- `New` GitHub Dimmed Theme
+
 **1.4.0**
 - `New` [github1s](https://github.com/conwnet/github1s)(VSCode) mode.
 
