@@ -1,5 +1,16 @@
 # Changelog
 
+**1.6.0**
+- `Fix` [Repositree extension doesn't work when address bar has a backslash](https://github.com/chouglesaud/repositree/issues/8)
+- `Improvements` GitHub URL Patterns.
+- `Improvements` Smooth Drawer Resizing.
+
+**1.5.2**
+- `Fix` [Hovering the repositree automatically increases the width.](https://github.com/chouglesaud/repositree/issues/7)
+
+**1.5.1**
+- `Fix` [Repositree extension doesn't work when address bar has a question mark](https://github.com/chouglesaud/repositree/issues/5)
+
 **1.5.0**
 - `New` GitHub Dimmed Theme
 
