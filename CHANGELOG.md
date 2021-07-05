@@ -1,5 +1,11 @@
 # Changelog
 
+**1.6.2**
+- `Fix` Dark high contrast theme text color.
+
+**1.6.1**
+- `New` Dark high contrast theme.
+
 **1.6.0**
 - `Fix` [Repositree extension doesn't work when address bar has a backslash](https://github.com/chouglesaud/repositree/issues/8)
 - `Improvements` GitHub URL Patterns.
